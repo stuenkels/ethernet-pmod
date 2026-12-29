@@ -1,5 +1,8 @@
 Copyright 2022, Brian Swetland <swetland@frotz.net>
 
+Modified 2026-12-28 by Elijah Stuenkel
+- Changed Ethernet Jack part.
+
 This source describes Open Hardware and is licensed under the CERN-OHL-P v2
 
 You may redistribute and modify this documentation and make products using
